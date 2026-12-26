@@ -7,7 +7,6 @@ tools/bin/
 cleanup-backup/
 
 # Editors and tools
-.claude/
 .vs/
 .vscode/
 *.log
